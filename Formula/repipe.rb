@@ -2,7 +2,6 @@ class Repipe < Formula
   desc "Trigger a CI pipeline and auto-retry it when it fails with a transient error"
   homepage "https://github.com/AbhayG21/repipe"
   url "https://github.com/AbhayG21/repipe/releases/download/v2.1.0/repipe", using: :nounzip
-  version "2.1.0"
   sha256 "747a2623d22cfae80f53cc7443c61f88952d5f3b73a42112ccc0202d8d85315d"
   license "MIT"
 
@@ -15,7 +14,7 @@ class Repipe < Formula
     libexec.install "repipe"
     (bin/"repipe").write <<~SH
       #!/bin/bash
-      exec "#{Formula["python@3.12"].opt_bin}/python3.12" "#{libexec}/repipe" "$@"
+      exec "#{formula_opt_bin("python@3.12")}/python3.12" "#{libexec}/repipe" "$@"
     SH
     chmod 0755, bin/"repipe"
   end
