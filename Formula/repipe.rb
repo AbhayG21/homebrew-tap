@@ -1,8 +1,8 @@
 class Repipe < Formula
   desc "Trigger a CI pipeline and auto-retry it when it fails with a transient error"
   homepage "https://github.com/AbhayG21/repipe"
-  url "https://github.com/AbhayG21/repipe/releases/download/v2.3.0/repipe", using: :nounzip
-  sha256 "ce953f113a27d43a4e1808b6f7de759dc6a4f3da505147a024362aa1ec0ad79a"
+  url "https://github.com/AbhayG21/repipe/releases/download/v2.4.0/repipe", using: :nounzip
+  sha256 "144d0918ea5e24172650c3feae4052187c2690a63ede2d85886fec867838102f"
   license "MIT"
 
   depends_on "python@3.12"
